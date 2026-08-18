@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Todos os Destinos — Globe Trekker</title>
+<meta name="description" content="Explore todos os destinos da Globe Trekker, organizados por região: EUA, Europa, Ásia, África, Oceania, Canadá, América do Sul e Caribe.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="index.html" class="logo">
+      <span class="logo__icon"><i class="fa-solid fa-paper-plane"></i></span>
+      GLOBE TREKKER
+    </a>
+
+    <nav class="nav" id="mainNav">
+      <a href="index.html#destinos">Destino</a>
+      <a href="index.html#planejar">Plano de viagem</a>
+      <a href="index.html#inspiracao">Inspiração</a>
+      <a href="index.html#loja">Loja</a>
+      <a href="index.html#blog">Blog</a>
+    </nav>
+
+    <div class="header__actions">
+      <button class="icon-btn" aria-label="Buscar">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <span class="icon-btn__label">Buscar</span>
+      </button>
+      <button class="btn btn--dark">Entrar</button>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <a href="index.html" class="back-link reveal"><i class="fa-solid fa-arrow-left"></i> Voltar para a página inicial</a>
+      <p class="eyebrow reveal">Catálogo completo</p>
+      <h1 class="reveal">Todos os Destinos</h1>
+      <p class="reveal">Da América do Norte à Oceania: reunimos, em um só lugar, todos os destinos que a Globe Trekker recomenda para a sua próxima aventura.</p>
+    </div>
+  </section>
+
+  <nav class="region-nav reveal" aria-label="Atalhos de região">
+    <a href="#popular">Popular</a>
+    <a href="#eua">EUA</a>
+    <a href="#europa">Europa</a>
+    <a href="#asia">Ásia</a>
+    <a href="#africa">África e Oriente Médio</a>
+    <a href="#oceania">Austrália e Pacífico</a>
+    <a href="#canada">Canadá</a>
+    <a href="#america-sul">América do Sul</a>
+    <a href="#caribe">Caribe</a>
+  </nav>
+
+  <!-- ===================== POPULAR ===================== -->
+  <section class="region-block" id="popular">
+    <div class="container">
+      <div class="region-block__head reveal">
+        <h2>Popular</h2>
+        <span>Os destinos mais procurados do momento</span>
+      </div>
+      <div class="dest-grid">
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/golden-bridge-vn/500/600" alt="Golden Bridge sustentada por mãos gigantes de pedra" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Golden Bridge, Bà Nà Hills</h3>
+          <p>Vietnã</p>
+        </article>
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/dubrovnik-croatia/500/600" alt="Cidade litorânea murada com telhados vermelhos" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Dubrovnik</h3>
+          <p>Croácia</p>
+        </article>
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/cappadocia-balloons/500/600" alt="Balões de ar quente coloridos sobre vale rochoso" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Balão de Ar Quente na Capadócia</h3>
+          <p>Turquia</p>
+        </article>
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/sydney-bridge/500/600" alt="Ponte icônica sobre a baía ao entardecer" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Sydney Harbour Bridge</h3>
+          <p>Austrália</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EUA ===================== -->
+  <section class="region-block" id="eua">
+    <div class="container">
+      <div class="region-block__head reveal">
+        <h2>Estados Unidos</h2>
+        <span>De costa a costa</span>
+      </div>
+      <div class="dest-grid">
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/grand-canyon-usa/500/600" alt="Grand Canyon ao entardecer" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Grand Canyon</h3>
+          <p>Arizona, EUA</p>
+        </article>
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/times-square-ny/500/600" alt="Luzes de neon da Times Square à noite" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Times Square</h3>
+          <p>Nova York, EUA</p>
+        </article>
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/golden-gate-sf/500/600" alt="Ponte Golden Gate entre a neblina" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Golden Gate Bridge</h3>
+          <p>São Francisco, EUA</p>
+        </article>
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/miami-beach-usa/500/600" alt="Praia de areia branca com cadeiras coloridas" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>South Beach</h3>
+          <p>Miami, EUA</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EUROPA ===================== -->
+  <section class="region-block" id="europa">
+    <div class="container">
+      <div class="region-block__head reveal">
+        <h2>Europa</h2>
+        <span>Clássicos que nunca saem de moda</span>
+      </div>
+      <div class="dest-grid">
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/eiffel-tower-paris/500/600" alt="Torre Eiffel vista de baixo" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Torre Eiffel</h3>
+          <p>Paris, França</p>
+        </article>
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/colosseum-rome/500/600" alt="Coliseu romano ao pôr do sol" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Coliseu</h3>
+          <p>Roma, Itália</p>
+        </article>
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/sagrada-familia-bcn/500/600" alt="Torres da Sagrada Família em Barcelona" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Sagrada Família</h3>
+          <p>Barcelona, Espanha</p>
+        </article>
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/santorini-greece/500/600" alt="Casas brancas e cúpulas azuis em Santorini" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Santorini</h3>
+          <p>Grécia</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ÁSIA ===================== -->
+  <section class="region-block" id="asia">
+    <div class="container">
+      <div class="region-block__head reveal">
+        <h2>Ásia</h2>
+        <span>História, natureza e espiritualidade</span>
+      </div>
+      <div class="dest-grid">
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/mount-fuji-japan/500/600" alt="Monte Fuji com neve no topo" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Monte Fuji</h3>
+          <p>Japão</p>
+        </article>
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/great-wall-china/500/600" alt="Grande Muralha da China entre montanhas" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Grande Muralha</h3>
+          <p>China</p>
+        </article>
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/angkor-wat-cambodia/500/600" alt="Templo de Angkor Wat ao amanhecer" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Angkor Wat</h3>
+          <p>Camboja</p>
+        </article>
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/taj-mahal-india/500/600" alt="Taj Mahal refletido na água" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Taj Mahal</h3>
+          <p>Índia</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ÁFRICA E ORIENTE MÉDIO ===================== -->
+  <section class="region-block" id="africa">
+    <div class="container">
+      <div class="region-block__head reveal">
+        <h2>África e Oriente Médio</h2>
+        <span>Aventura, deserto e vida selvagem</span>
+      </div>
+      <div class="dest-grid">
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/giza-pyramids-egypt/500/600" alt="Pirâmides de Gizé sob o sol" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Pirâmides de Gizé</h3>
+          <p>Egito</p>
+        </article>
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/serengeti-tanzania/500/600" alt="Savana do Serengeti com animais selvagens" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Safári no Serengeti</h3>
+          <p>Tanzânia</p>
+        </article>
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/petra-jordan/500/600" alt="Fachada esculpida na rocha em Petra" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Petra</h3>
+          <p>Jordânia</p>
+        </article>
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/sahara-morocco/500/600" alt="Dunas douradas do deserto do Saara" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Deserto do Saara</h3>
+          <p>Marrocos</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== AUSTRÁLIA E PACÍFICO ===================== -->
+  <section class="region-block" id="oceania">
+    <div class="container">
+      <div class="region-block__head reveal">
+        <h2>Austrália e Pacífico</h2>
+        <span>Ilhas, recifes e paisagens únicas</span>
+      </div>
+      <div class="dest-grid">
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/uluru-australia/500/600" alt="Rocha de Uluru ao entardecer" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Uluru</h3>
+          <p>Austrália</p>
+        </article>
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/great-barrier-reef/500/600" alt="Recife de coral visto de cima" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Grande Barreira de Corais</h3>
+          <p>Austrália</p>
+        </article>
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/bora-bora-polynesia/500/600" alt="Bangalôs sobre a água turquesa" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Bora Bora</h3>
+          <p>Polinésia Francesa</p>
+        </article>
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/milford-sound-nz/500/600" alt="Fiorde cercado por montanhas verdes" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Milford Sound</h3>
+          <p>Nova Zelândia</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CANADÁ ===================== -->
+  <section class="region-block" id="canada">
+    <div class="container">
+      <div class="region-block__head reveal">
+        <h2>Canadá</h2>
+        <span>Lagos, montanhas e cidades históricas</span>
+      </div>
+      <div class="dest-grid">
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/lake-louise-banff/500/600" alt="Lago Louise com água azul-turquesa" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Lago Louise</h3>
+          <p>Banff, Canadá</p>
+        </article>
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/niagara-falls-canada/500/600" alt="Cataratas do Niágara com névoa" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Cataratas do Niágara</h3>
+          <p>Ontário, Canadá</p>
+        </article>
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/quebec-old-town/500/600" alt="Ruas históricas da Cidade de Quebec" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Cidade de Quebec</h3>
+          <p>Quebec, Canadá</p>
+        </article>
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/canadian-rockies/500/600" alt="Montanhas Rochosas canadenses" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Montanhas Rochosas</h3>
+          <p>Alberta, Canadá</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== AMÉRICA DO SUL ===================== -->
+  <section class="region-block" id="america-sul">
+    <div class="container">
+      <div class="region-block__head reveal">
+        <h2>América do Sul</h2>
+        <span>Ruínas antigas e paisagens selvagens</span>
+      </div>
+      <div class="dest-grid">
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/machu-picchu-peru/500/600" alt="Ruínas de Machu Picchu entre montanhas" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Machu Picchu</h3>
+          <p>Peru</p>
+        </article>
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/christ-redeemer-rio/500/600" alt="Cristo Redentor com vista para o Rio de Janeiro" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Cristo Redentor</h3>
+          <p>Rio de Janeiro, Brasil</p>
+        </article>
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/salar-uyuni-bolivia/500/600" alt="Deserto de sal refletindo o céu" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Salar de Uyuni</h3>
+          <p>Bolívia</p>
+        </article>
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/patagonia-argentina/500/600" alt="Geleiras e montanhas da Patagônia" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Patagônia</h3>
+          <p>Argentina</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CARIBE ===================== -->
+  <section class="region-block" id="caribe">
+    <div class="container">
+      <div class="region-block__head reveal">
+        <h2>Caribe</h2>
+        <span>Praias paradisíacas e águas cristalinas</span>
+      </div>
+      <div class="dest-grid">
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/punta-cana-beach/500/600" alt="Praia de areia branca com coqueiros" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Punta Cana</h3>
+          <p>República Dominicana</p>
+        </article>
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/seven-mile-beach-cayman/500/600" alt="Águas cristalinas nas Ilhas Cayman" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Seven Mile Beach</h3>
+          <p>Ilhas Cayman</p>
+        </article>
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/old-san-juan-pr/500/600" alt="Ruas coloniais coloridas em San Juan" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Old San Juan</h3>
+          <p>Porto Rico</p>
+        </article>
+        <article class="dest-card">
+          <div class="dest-card__img">
+            <img src="https://picsum.photos/seed/nassau-bahamas/500/600" alt="Barcos coloridos na costa de Nassau" loading="lazy">
+            <span class="dest-card__like"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <h3>Nassau</h3>
+          <p>Bahamas</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <a href="index.html" class="logo logo--light">
+        <span class="logo__icon"><i class="fa-solid fa-paper-plane"></i></span>
+        GLOBE TREKKER
+      </a>
+      <p>Siga-nos em</p>
+      <div class="socials">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#" aria-label="Youtube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+      </div>
+    </div>
+
+    <div class="footer__col">
+      <h4>Sobre nós</h4>
+      <a href="index.html">Sobre a Global Trekker</a>
+      <a href="#">Fale Conosco</a>
+      <a href="#">Termos e Condições</a>
+      <a href="#">Política de Privacidade</a>
+      <a href="#">Trabalhe Conosco</a>
+      <a href="#">Escreva Para Nós</a>
+      <a href="#">Configurações de Cookies</a>
+    </div>
+
+    <div class="footer__col">
+      <h4>Interesse de Viagem</h4>
+      <a href="#">Viagem em Família</a>
+      <a href="#">Lua de Mel</a>
+      <a href="#">Aventura</a>
+      <a href="#">Arte e Cultura</a>
+      <a href="#">Vida Selvagem e Natureza</a>
+      <a href="#">Viagem com Orçamento Limitado</a>
+      <a href="#">Viagens de Estrada</a>
+    </div>
+
+    <div class="footer__col">
+      <h4>Principais Destinos</h4>
+      <a href="#popular">Popular</a>
+      <a href="#europa">Europa</a>
+      <a href="#asia">Ásia</a>
+      <a href="#eua">Estados Unidos</a>
+      <a href="#oceania">Oceania</a>
+      <a href="#canada">Canadá</a>
+    </div>
+
+    <div class="footer__col">
+      <h4>Loja de Guias</h4>
+      <a href="#">Guia de Destinos</a>
+      <a href="#">Guias em Outros Idiomas</a>
+      <a href="#">Guias de Compras</a>
+      <a href="#">Guias de Viagem Infantil</a>
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <div class="container">
+      <p>Copyright © 2026 Globe Trekker. Todos os direitos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+<button class="scroll-top" id="scrollTop" aria-label="Voltar ao topo">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Planos de Viagem — Globe Trekker</title>
+<meta name="description" content="Roteiros prontos da Globe Trekker: aventura, romance, natureza e cultura, com fotos, duração e preços por pessoa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="index.html" class="logo">
+      <span class="logo__icon"><i class="fa-solid fa-paper-plane"></i></span>
+      GLOBE TREKKER
+    </a>
+    <nav class="nav" id="mainNav">
+      <a href="index.html#destinos">Destino</a>
+      <a href="plano-de-viagem.html">Plano de viagem</a>
+      <a href="index.html#inspiracao">Inspiração</a>
+      <a href="loja.html">Loja</a>
+      <a href="artigos.html">Blog</a>
+    </nav>
+    <div class="header__actions">
+      <button class="icon-btn" aria-label="Buscar">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <span class="icon-btn__label">Buscar</span>
+      </button>
+      <button class="btn btn--dark">Entrar</button>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="plan-hero">
+    <img src="https://picsum.photos/seed/travel-planning-map/1600/900" alt="Mapa e itens de planejamento de viagem" class="plan-hero__bg" loading="lazy">
+    <div class="plan-hero__overlay"></div>
+    <div class="container plan-hero__content reveal">
+      <p class="eyebrow">Roteiros prontos</p>
+      <h1>Planos de Viagem</h1>
+      <p>Roteiros pensados por especialistas, prontos para reservar ou usar como ponto de partida para o seu próprio itinerário — com voos, hospedagem e passeios já pensados para você.</p>
+    </div>
+  </section>
+
+  <!-- PLANOS -->
+  <section class="section">
+    <div class="container">
+      <div class="section__head reveal">
+        <h2>Roteiros em Destaque</h2>
+        <a href="loja.html" class="btn btn--outline">Ver itens da loja</a>
+      </div>
+
+      <div class="plans-grid">
+
+        <article class="plan-card reveal">
+          <div class="plan-card__img">
+            <img src="https://picsum.photos/seed/santorini-greece/600/460" alt="Casas brancas e cúpulas azuis em Santorini" loading="lazy">
+            <span class="plan-card__badge">Mais vendido</span>
+            <span class="plan-card__days"><i class="fa-regular fa-clock"></i> 7 dias</span>
+          </div>
+          <div class="plan-card__body">
+            <h3>Romance nas Ilhas Gregas</h3>
+            <p>Pôr do sol em Oia, passeio de barco pela caldeira vulcânica e jantares à beira-mar em Santorini e Mykonos.</p>
+            <div class="plan-card__meta">
+              <span><i class="fa-solid fa-user-group"></i> 2 pessoas</span>
+              <span><i class="fa-solid fa-plane"></i> Voo incluso</span>
+              <span><i class="fa-solid fa-hotel"></i> Hotel 4★</span>
+            </div>
+            <div class="plan-card__footer">
+              <div class="plan-card__price">R$ 8.490<span>por pessoa</span></div>
+              <button class="btn btn--primary btn--sm">Ver detalhes</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="plan-card reveal reveal--delay-1">
+          <div class="plan-card__img">
+            <img src="https://picsum.photos/seed/patagonia-argentina/600/460" alt="Geleiras e montanhas da Patagônia" loading="lazy">
+            <span class="plan-card__days"><i class="fa-regular fa-clock"></i> 10 dias</span>
+          </div>
+          <div class="plan-card__body">
+            <h3>Aventura na Patagônia</h3>
+            <p>Trekking entre geleiras, mirantes selvagens e noites em pousadas de montanha na fronteira Argentina-Chile.</p>
+            <div class="plan-card__meta">
+              <span><i class="fa-solid fa-user-group"></i> Grupo pequeno</span>
+              <span><i class="fa-solid fa-person-hiking"></i> Nível moderado</span>
+              <span><i class="fa-solid fa-campground"></i> Guia local</span>
+            </div>
+            <div class="plan-card__footer">
+              <div class="plan-card__price">R$ 11.200<span>por pessoa</span></div>
+              <button class="btn btn--primary btn--sm">Ver detalhes</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="plan-card reveal reveal--delay-2">
+          <div class="plan-card__img">
+            <img src="https://picsum.photos/seed/eiffel-tower-paris/600/460" alt="Torre Eiffel vista de baixo" loading="lazy">
+            <span class="plan-card__days"><i class="fa-regular fa-clock"></i> 12 dias</span>
+          </div>
+          <div class="plan-card__body">
+            <h3>Clássicos da Europa</h3>
+            <p>Paris, Roma e Barcelona em um único roteiro: museus, gastronomia local e trens de alta velocidade entre cidades.</p>
+            <div class="plan-card__meta">
+              <span><i class="fa-solid fa-user-group"></i> Até 6 pessoas</span>
+              <span><i class="fa-solid fa-train"></i> Trens inclusos</span>
+              <span><i class="fa-solid fa-hotel"></i> Hotel 4★</span>
+            </div>
+            <div class="plan-card__footer">
+              <div class="plan-card__price">R$ 14.900<span>por pessoa</span></div>
+              <button class="btn btn--primary btn--sm">Ver detalhes</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="plan-card reveal">
+          <div class="plan-card__img">
+            <img src="https://picsum.photos/seed/serengeti-tanzania/600/460" alt="Savana do Serengeti com animais selvagens" loading="lazy">
+            <span class="plan-card__days"><i class="fa-regular fa-clock"></i> 8 dias</span>
+          </div>
+          <div class="plan-card__body">
+            <h3>Safári no Serengeti</h3>
+            <p>Observação da grande migração, acampamentos de luxo e voos panorâmicos sobre a savana da Tanzânia.</p>
+            <div class="plan-card__meta">
+              <span><i class="fa-solid fa-user-group"></i> Grupo pequeno</span>
+              <span><i class="fa-solid fa-binoculars"></i> Safári diário</span>
+              <span><i class="fa-solid fa-campground"></i> All-inclusive</span>
+            </div>
+            <div class="plan-card__footer">
+              <div class="plan-card__price">R$ 17.300<span>por pessoa</span></div>
+              <button class="btn btn--primary btn--sm">Ver detalhes</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="plan-card reveal reveal--delay-1">
+          <div class="plan-card__img">
+            <img src="https://picsum.photos/seed/bora-bora-polynesia/600/460" alt="Bangalôs sobre a água turquesa" loading="lazy">
+            <span class="plan-card__badge">Lua de mel</span>
+            <span class="plan-card__days"><i class="fa-regular fa-clock"></i> 6 dias</span>
+          </div>
+          <div class="plan-card__body">
+            <h3>Bangalôs na Polinésia</h3>
+            <p>Bangalô sobre a água em Bora Bora, mergulho com raias e jantar privativo na praia ao entardecer.</p>
+            <div class="plan-card__meta">
+              <span><i class="fa-solid fa-user-group"></i> 2 pessoas</span>
+              <span><i class="fa-solid fa-plane"></i> Voo incluso</span>
+              <span><i class="fa-solid fa-water"></i> Bangalô sobre a água</span>
+            </div>
+            <div class="plan-card__footer">
+              <div class="plan-card__price">R$ 22.400<span>por pessoa</span></div>
+              <button class="btn btn--primary btn--sm">Ver detalhes</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="plan-card reveal reveal--delay-2">
+          <div class="plan-card__img">
+            <img src="https://picsum.photos/seed/milford-sound-nz/600/460" alt="Fiorde cercado por montanhas verdes" loading="lazy">
+            <span class="plan-card__days"><i class="fa-regular fa-clock"></i> 14 dias</span>
+          </div>
+          <div class="plan-card__body">
+            <h3>Nova Zelândia e Austrália</h3>
+            <p>Fiordes, trilhas e cidades costeiras em um roteiro que cruza os dois países pela Oceania.</p>
+            <div class="plan-card__meta">
+              <span><i class="fa-solid fa-user-group"></i> Até 8 pessoas</span>
+              <span><i class="fa-solid fa-van-shuttle"></i> Transporte incluso</span>
+              <span><i class="fa-solid fa-hotel"></i> Hotel 4★</span>
+            </div>
+            <div class="plan-card__footer">
+              <div class="plan-card__price">R$ 19.800<span>por pessoa</span></div>
+              <button class="btn btn--primary btn--sm">Ver detalhes</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section class="section section--tint">
+    <div class="container">
+      <div class="section__head reveal">
+        <h2>Como Funciona</h2>
+      </div>
+      <div class="plan-steps">
+        <div class="plan-step reveal">
+          <div class="plan-step__icon"><i class="fa-solid fa-magnifying-glass-location"></i></div>
+          <h4>1. Escolha seu roteiro</h4>
+          <p>Explore os planos prontos ou nos conte o tipo de viagem que você tem em mente.</p>
+        </div>
+        <div class="plan-step reveal reveal--delay-1">
+          <div class="plan-step__icon"><i class="fa-solid fa-headset"></i></div>
+          <h4>2. Fale com um especialista</h4>
+          <p>Um consultor de viagens ajusta datas, hospedagem e passeios de acordo com o seu perfil.</p>
+        </div>
+        <div class="plan-step reveal reveal--delay-2">
+          <div class="plan-step__icon"><i class="fa-solid fa-sliders"></i></div>
+          <h4>3. Personalize sua viagem</h4>
+          <p>Adicione paradas extras, troque hotéis ou estenda a estadia em qualquer cidade do roteiro.</p>
+        </div>
+        <div class="plan-step reveal reveal--delay-3">
+          <div class="plan-step__icon"><i class="fa-solid fa-plane-departure"></i></div>
+          <h4>4. Embarque</h4>
+          <p>Receba seu itinerário completo por e-mail e aproveite a viagem com suporte 24h da Globe Trekker.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / ORÇAMENTO -->
+  <section class="newsletter">
+    <img src="https://picsum.photos/seed/mountain-lake-trip/1600/900" alt="Lago cercado por montanhas ao entardecer" class="newsletter__bg" loading="lazy">
+    <div class="newsletter__overlay"></div>
+    <div class="container newsletter__content reveal">
+      <h2>Não encontrou o roteiro ideal?</h2>
+      <form class="newsletter__form" id="planForm" data-toast="planToast">
+        <input type="text" placeholder="Para onde você quer ir?" required aria-label="Destino desejado">
+        <button type="submit" class="btn btn--primary">Solicitar orçamento</button>
+      </form>
+      <p class="newsletter__note">Um especialista da Globe Trekker entra em contato com um roteiro sob medida para você.</p>
+      <span class="newsletter__toast" id="planToast"><i class="fa-solid fa-circle-check"></i> Solicitação enviada! Em breve entraremos em contato.</span>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <a href="index.html" class="logo logo--light">
+        <span class="logo__icon"><i class="fa-solid fa-paper-plane"></i></span>
+        GLOBE TREKKER
+      </a>
+      <p>Siga-nos em</p>
+      <div class="socials">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#" aria-label="Youtube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+      </div>
+    </div>
+    <div class="footer__col">
+      <h4>Sobre nós</h4>
+      <a href="index.html">Sobre a Global Trekker</a>
+      <a href="#">Fale Conosco</a>
+      <a href="#">Termos e Condições</a>
+      <a href="#">Política de Privacidade</a>
+    </div>
+    <div class="footer__col">
+      <h4>Interesse de Viagem</h4>
+      <a href="#">Viagem em Família</a>
+      <a href="#">Lua de Mel</a>
+      <a href="#">Aventura</a>
+      <a href="#">Arte e Cultura</a>
+    </div>
+    <div class="footer__col">
+      <h4>Principais Destinos</h4>
+      <a href="todos-os-destinos.html#popular">Popular</a>
+      <a href="todos-os-destinos.html#europa">Europa</a>
+      <a href="todos-os-destinos.html#asia">Ásia</a>
+      <a href="todos-os-destinos.html#eua">Estados Unidos</a>
+    </div>
+    <div class="footer__col">
+      <h4>Loja de Guias</h4>
+      <a href="loja.html">Guia de Destinos</a>
+      <a href="loja.html">Guias de Compras</a>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <div class="container"><p>Copyright © 2026 Globe Trekker. Todos os direitos reservados.</p></div>
+  </div>
+</footer>
+
+<button class="scroll-top" id="scrollTop" aria-label="Voltar ao topo">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<script src="js/script.js"></script>
+</body>
+</html>

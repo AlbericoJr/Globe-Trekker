@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loja — Globe Trekker</title>
+<meta name="description" content="Loja Globe Trekker: malas, acessórios, eletrônicos de viagem e guias impressos, com preços e promoções.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="index.html" class="logo">
+      <span class="logo__icon"><i class="fa-solid fa-paper-plane"></i></span>
+      GLOBE TREKKER
+    </a>
+    <nav class="nav" id="mainNav">
+      <a href="index.html#destinos">Destino</a>
+      <a href="plano-de-viagem.html">Plano de viagem</a>
+      <a href="index.html#inspiracao">Inspiração</a>
+      <a href="loja.html">Loja</a>
+      <a href="artigos.html">Blog</a>
+    </nav>
+    <div class="header__actions">
+      <button class="icon-btn" aria-label="Buscar">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <span class="icon-btn__label">Buscar</span>
+      </button>
+      <button class="btn btn--dark">Entrar</button>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero shop-hero">
+    <div class="container">
+      <a href="index.html" class="back-link reveal"><i class="fa-solid fa-arrow-left"></i> Voltar para a página inicial</a>
+      <p class="eyebrow reveal">Loja Globe Trekker</p>
+      <h1 class="reveal">Equipamentos para a Sua Próxima Viagem</h1>
+      <p class="reveal">Malas, acessórios, eletrônicos e guias impressos selecionados para viajar com mais praticidade — com frete para todo o Brasil.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:10px;">
+    <div class="container">
+      <div class="tabs reveal" id="shopTabs">
+        <button class="shop-tab tab tab--active" data-shopcat="todos">Todos</button>
+        <button class="shop-tab tab" data-shopcat="malas">Malas e Bagagem</button>
+        <button class="shop-tab tab" data-shopcat="acessorios">Acessórios</button>
+        <button class="shop-tab tab" data-shopcat="eletronicos">Eletrônicos</button>
+        <button class="shop-tab tab" data-shopcat="guias">Guias e Livros</button>
+      </div>
+
+      <div class="product-grid" id="shopGrid">
+
+        <article class="product-card" data-category="malas">
+          <div class="product-card__img">
+            <span class="product-card__discount">-25%</span>
+            <img src="https://picsum.photos/seed/travel-suitcase-cabin/450/450" alt="Mala de viagem para cabine" loading="lazy">
+            <span class="product-card__wish"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__cat">Malas e Bagagem</span>
+            <h3>Mala de Cabine 55L com Rodas 360°</h3>
+            <p class="product-card__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star-half-stroke"></i><span>(128)</span></p>
+            <div class="product-card__price-row">
+              <div><span class="product-card__price">R$ 449,90</span><span class="product-card__old-price">R$ 599,90</span></div>
+              <button class="product-card__add" aria-label="Adicionar ao carrinho"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="acessorios">
+          <div class="product-card__img">
+            <img src="https://picsum.photos/seed/anti-theft-backpack/450/450" alt="Mochila antifurto para notebook" loading="lazy">
+            <span class="product-card__wish"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__cat">Acessórios</span>
+            <h3>Mochila Antifurto para Notebook</h3>
+            <p class="product-card__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(96)</span></p>
+            <div class="product-card__price-row">
+              <div><span class="product-card__price">R$ 279,90</span></div>
+              <button class="product-card__add" aria-label="Adicionar ao carrinho"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="eletronicos">
+          <div class="product-card__img">
+            <img src="https://picsum.photos/seed/universal-plug-adapter/450/450" alt="Adaptador universal de tomada" loading="lazy">
+            <span class="product-card__wish"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__cat">Eletrônicos</span>
+            <h3>Adaptador Universal de Tomada</h3>
+            <p class="product-card__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><span>(214)</span></p>
+            <div class="product-card__price-row">
+              <div><span class="product-card__price">R$ 89,90</span></div>
+              <button class="product-card__add" aria-label="Adicionar ao carrinho"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="guias">
+          <div class="product-card__img">
+            <img src="https://picsum.photos/seed/europe-travel-guidebook/450/450" alt="Guia impresso de viagem pela Europa" loading="lazy">
+            <span class="product-card__wish"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__cat">Guias e Livros</span>
+            <h3>Guia Impresso — Europa Clássica 2024</h3>
+            <p class="product-card__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(57)</span></p>
+            <div class="product-card__price-row">
+              <div><span class="product-card__price">R$ 69,90</span></div>
+              <button class="product-card__add" aria-label="Adicionar ao carrinho"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="acessorios">
+          <div class="product-card__img">
+            <span class="product-card__discount">-15%</span>
+            <img src="https://picsum.photos/seed/packing-cubes-organizer/450/450" alt="Kit organizadores de mala" loading="lazy">
+            <span class="product-card__wish"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__cat">Acessórios</span>
+            <h3>Kit Organizadores de Mala (6 peças)</h3>
+            <p class="product-card__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star-half-stroke"></i><span>(183)</span></p>
+            <div class="product-card__price-row">
+              <div><span class="product-card__price">R$ 119,90</span><span class="product-card__old-price">R$ 139,90</span></div>
+              <button class="product-card__add" aria-label="Adicionar ao carrinho"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="eletronicos">
+          <div class="product-card__img">
+            <span class="product-card__discount">-17%</span>
+            <img src="https://picsum.photos/seed/portable-powerbank/450/450" alt="Powerbank portátil 20000mAh" loading="lazy">
+            <span class="product-card__wish"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__cat">Eletrônicos</span>
+            <h3>Power Bank 20.000mAh Carregamento Rápido</h3>
+            <p class="product-card__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star-half-stroke"></i><span>(342)</span></p>
+            <div class="product-card__price-row">
+              <div><span class="product-card__price">R$ 189,90</span><span class="product-card__old-price">R$ 229,90</span></div>
+              <button class="product-card__add" aria-label="Adicionar ao carrinho"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="acessorios">
+          <div class="product-card__img">
+            <img src="https://picsum.photos/seed/travel-neck-pillow/450/450" alt="Almofada de pescoço para viagem" loading="lazy">
+            <span class="product-card__wish"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__cat">Acessórios</span>
+            <h3>Almofada de Pescoço Memory Foam</h3>
+            <p class="product-card__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><span>(88)</span></p>
+            <div class="product-card__price-row">
+              <div><span class="product-card__price">R$ 99,90</span></div>
+              <button class="product-card__add" aria-label="Adicionar ao carrinho"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="guias">
+          <div class="product-card__img">
+            <img src="https://picsum.photos/seed/asia-travel-guidebook/450/450" alt="Guia impresso de viagem pelo Sudeste Asiático" loading="lazy">
+            <span class="product-card__wish"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__cat">Guias e Livros</span>
+            <h3>Guia Impresso — Sudeste Asiático</h3>
+            <p class="product-card__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star-half-stroke"></i><span>(41)</span></p>
+            <div class="product-card__price-row">
+              <div><span class="product-card__price">R$ 69,90</span></div>
+              <button class="product-card__add" aria-label="Adicionar ao carrinho"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="malas">
+          <div class="product-card__img">
+            <img src="https://picsum.photos/seed/travel-toiletry-bag/450/450" alt="Necessaire de viagem impermeável" loading="lazy">
+            <span class="product-card__wish"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__cat">Malas e Bagagem</span>
+            <h3>Necessaire de Viagem Impermeável</h3>
+            <p class="product-card__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(72)</span></p>
+            <div class="product-card__price-row">
+              <div><span class="product-card__price">R$ 59,90</span></div>
+              <button class="product-card__add" aria-label="Adicionar ao carrinho"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="acessorios">
+          <div class="product-card__img">
+            <img src="https://picsum.photos/seed/tsa-digital-lock/450/450" alt="Cadeado TSA com trava digital" loading="lazy">
+            <span class="product-card__wish"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__cat">Acessórios</span>
+            <h3>Cadeado TSA com Trava Digital</h3>
+            <p class="product-card__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><span>(65)</span></p>
+            <div class="product-card__price-row">
+              <div><span class="product-card__price">R$ 49,90</span></div>
+              <button class="product-card__add" aria-label="Adicionar ao carrinho"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="malas">
+          <div class="product-card__img">
+            <span class="product-card__discount">-20%</span>
+            <img src="https://picsum.photos/seed/duffel-bag-travel/450/450" alt="Bolsa de viagem tipo duffel" loading="lazy">
+            <span class="product-card__wish"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__cat">Malas e Bagagem</span>
+            <h3>Bolsa de Viagem Duffel 40L</h3>
+            <p class="product-card__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star-half-stroke"></i><span>(104)</span></p>
+            <div class="product-card__price-row">
+              <div><span class="product-card__price">R$ 159,90</span><span class="product-card__old-price">R$ 199,90</span></div>
+              <button class="product-card__add" aria-label="Adicionar ao carrinho"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="eletronicos">
+          <div class="product-card__img">
+            <img src="https://picsum.photos/seed/luggage-tracker-gps/450/450" alt="Rastreador GPS para bagagem" loading="lazy">
+            <span class="product-card__wish"><i class="fa-regular fa-heart"></i></span>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__cat">Eletrônicos</span>
+            <h3>Rastreador GPS para Bagagem</h3>
+            <p class="product-card__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><span>(129)</span></p>
+            <div class="product-card__price-row">
+              <div><span class="product-card__price">R$ 149,90</span></div>
+              <button class="product-card__add" aria-label="Adicionar ao carrinho"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-state" id="shopEmpty" hidden style="text-align:center; color:var(--ink-soft); padding:40px 0;">
+        Nenhum produto encontrado nessa categoria no momento.
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <a href="index.html" class="logo logo--light">
+        <span class="logo__icon"><i class="fa-solid fa-paper-plane"></i></span>
+        GLOBE TREKKER
+      </a>
+      <p>Siga-nos em</p>
+      <div class="socials">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#" aria-label="Youtube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+      </div>
+    </div>
+    <div class="footer__col">
+      <h4>Sobre nós</h4>
+      <a href="index.html">Sobre a Global Trekker</a>
+      <a href="#">Fale Conosco</a>
+      <a href="#">Termos e Condições</a>
+      <a href="#">Política de Privacidade</a>
+    </div>
+    <div class="footer__col">
+      <h4>Interesse de Viagem</h4>
+      <a href="plano-de-viagem.html">Roteiros Prontos</a>
+      <a href="#">Aventura</a>
+      <a href="#">Arte e Cultura</a>
+    </div>
+    <div class="footer__col">
+      <h4>Principais Destinos</h4>
+      <a href="todos-os-destinos.html#popular">Popular</a>
+      <a href="todos-os-destinos.html#europa">Europa</a>
+      <a href="todos-os-destinos.html#asia">Ásia</a>
+    </div>
+    <div class="footer__col">
+      <h4>Loja de Guias</h4>
+      <a href="loja.html">Guia de Destinos</a>
+      <a href="loja.html">Guias de Compras</a>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <div class="container"><p>Copyright © 2026 Globe Trekker. Todos os direitos reservados.</p></div>
+  </div>
+</footer>
+
+<a href="#" class="cart-fab" aria-label="Ver carrinho" id="cartFab">
+  <i class="fa-solid fa-cart-shopping"></i>
+  <span class="cart-fab__count" id="cartCount">0</span>
+</a>
+
+<button class="scroll-top" id="scrollTop" aria-label="Voltar ao topo">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<script src="js/script.js"></script>
+</body>
+</html>

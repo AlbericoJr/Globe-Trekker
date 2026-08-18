@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog — Globe Trekker</title>
+<meta name="description" content="Todos os artigos da Globe Trekker, organizados por tema: comida e bebida, compras, hotéis e orçamento de viagem.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="../index.html" class="logo">
+      <span class="logo__icon"><i class="fa-solid fa-paper-plane"></i></span>
+      GLOBE TREKKER
+    </a>
+    <nav class="nav" id="mainNav">
+      <a href="../index.html#destinos">Destino</a>
+      <a href="../index.html#planejar">Plano de viagem</a>
+      <a href="../index.html#inspiracao">Inspiração</a>
+      <a href="../index.html#loja">Loja</a>
+      <a href="artigos.html">Blog</a>
+    </nav>
+    <div class="header__actions">
+      <button class="icon-btn" aria-label="Buscar">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <span class="icon-btn__label">Buscar</span>
+      </button>
+      <button class="btn btn--dark">Entrar</button>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <a href="../index.html" class="back-link reveal"><i class="fa-solid fa-arrow-left"></i> Voltar para a página inicial</a>
+      <p class="eyebrow reveal">Blog Globe Trekker</p>
+      <h1 class="reveal">Todos os Artigos</h1>
+      <p class="reveal">Histórias, dicas e roteiros escritos por quem viaja de verdade. Filtre por tema e encontre a leitura certa para a sua próxima aventura.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:10px;">
+    <div class="container">
+      <div class="tabs reveal" id="blogTabs">
+        <button class="cat-tab tab tab--active" data-category="todos">Todos</button>
+        <button class="cat-tab tab" data-category="food">Comida e Bebida</button>
+        <button class="cat-tab tab" data-category="shopping">Compras</button>
+        <button class="cat-tab tab" data-category="hotels">Hotéis</button>
+        <button class="cat-tab tab" data-category="budget">Orçamento de Viagem</button>
+      </div>
+
+      <div class="article-grid" id="blogGrid">
+
+        <article class="article-card" data-category="food">
+          <a class="story-card__link" href="#">
+            <div class="article-card__img">
+              <img src="https://picsum.photos/seed/la-burgers/600/460" alt="Casal se divertindo comendo hambúrgueres" loading="lazy">
+            </div>
+            <div class="article-card__body">
+              <span class="tag tag--food">Comida e Bebida</span>
+              <h3>Guia de comida e bebida em Los Angeles: 10 coisas para experimentar em Los Angeles, Califórnia</h3>
+              <p class="article-card__excerpt">Tacos de rua depois da meia-noite, brunch com abacate e uma passagem obrigatória pelo Grand Central Market.</p>
+              <p class="story-meta"><i class="fa-regular fa-calendar"></i> 19 Ago, 2024 &nbsp;•&nbsp; <i class="fa-regular fa-clock"></i> 4 min de leitura</p>
+            </div>
+          </a>
+        </article>
+
+        <article class="article-card" data-category="shopping">
+          <a class="story-card__link" href="#">
+            <div class="article-card__img">
+              <img src="https://picsum.photos/seed/london-market/600/460" alt="Mercado colorido de rua em Londres" loading="lazy">
+            </div>
+            <div class="article-card__body">
+              <span class="tag tag--shopping">Compras</span>
+              <h3>15 Mercados no Sul de Londres que Você Vai Amar</h3>
+              <p class="article-card__excerpt">De Brixton Village a Greenwich Market: um roteiro pelos mercados mais autênticos da cidade.</p>
+              <p class="story-meta"><i class="fa-regular fa-calendar"></i> 15 Ago, 2024 &nbsp;•&nbsp; <i class="fa-regular fa-clock"></i> 6 min de leitura</p>
+            </div>
+          </a>
+        </article>
+
+        <article class="article-card" data-category="hotels">
+          <a class="story-card__link" href="#">
+            <div class="article-card__img">
+              <img src="https://picsum.photos/seed/hotel-pool/600/460" alt="Piscina de resort com espreguiçadeiras" loading="lazy">
+            </div>
+            <div class="article-card__body">
+              <span class="tag tag--hotels">Hotéis</span>
+              <h3>10 hotéis incríveis para reservar com pontos em 2024</h3>
+              <p class="article-card__excerpt">Como fazer seus pontos renderem diárias em resorts, hotéis de cidade e pousadas de montanha.</p>
+              <p class="story-meta"><i class="fa-regular fa-calendar"></i> 10 Ago, 2024 &nbsp;•&nbsp; <i class="fa-regular fa-clock"></i> 5 min de leitura</p>
+            </div>
+          </a>
+        </article>
+
+        <article class="article-card" data-category="budget">
+          <a class="story-card__link" href="#">
+            <div class="article-card__img">
+              <img src="https://picsum.photos/seed/chicago-street/600/460" alt="Rua movimentada de Chicago" loading="lazy">
+            </div>
+            <div class="article-card__body">
+              <span class="tag tag--budget">Orçamento de Viagem</span>
+              <h3>Visitando Chicago com Orçamento Limitado: Refeições Baratas e Ofertas de Atrações</h3>
+              <p class="article-card__excerpt">Parques gratuitos, museus com entrada livre e pizza por fatia: como aproveitar a cidade gastando pouco.</p>
+              <p class="story-meta"><i class="fa-regular fa-calendar"></i> 02 Ago, 2024 &nbsp;•&nbsp; <i class="fa-regular fa-clock"></i> 8 min de leitura</p>
+            </div>
+          </a>
+        </article>
+
+      </div>
+
+      <p class="empty-state" id="blogEmpty" hidden style="text-align:center; color:var(--ink-soft); padding:40px 0;">
+        Ainda não há artigos publicados nesse tema. Volte em breve!
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <a href="../index.html" class="logo logo--light">
+        <span class="logo__icon"><i class="fa-solid fa-paper-plane"></i></span>
+        GLOBE TREKKER
+      </a>
+      <p>Siga-nos em</p>
+      <div class="socials">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#" aria-label="Youtube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+      </div>
+    </div>
+    <div class="footer__col">
+      <h4>Sobre nós</h4>
+      <a href="../index.html">Sobre a Global Trekker</a>
+      <a href="#">Fale Conosco</a>
+      <a href="#">Termos e Condições</a>
+      <a href="#">Política de Privacidade</a>
+    </div>
+    <div class="footer__col">
+      <h4>Interesse de Viagem</h4>
+      <a href="#">Viagem em Família</a>
+      <a href="#">Aventura</a>
+      <a href="#">Arte e Cultura</a>
+      <a href="#">Viagens de Estrada</a>
+    </div>
+    <div class="footer__col">
+      <h4>Principais Destinos</h4>
+      <a href="../todos-os-destinos.html#popular">Popular</a>
+      <a href="../todos-os-destinos.html#europa">Europa</a>
+      <a href="../todos-os-destinos.html#asia">Ásia</a>
+      <a href="../todos-os-destinos.html#eua">Estados Unidos</a>
+    </div>
+    <div class="footer__col">
+      <h4>Loja de Guias</h4>
+      <a href="#">Guia de Destinos</a>
+      <a href="#">Guias de Compras</a>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <div class="container"><p>Copyright © 2026 Globe Trekker. Todos os direitos reservados.</p></div>
+  </div>
+</footer>
+
+<button class="scroll-top" id="scrollTop" aria-label="Voltar ao topo">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<script src="../js/script.js"></script>
+</body>
+</html>
