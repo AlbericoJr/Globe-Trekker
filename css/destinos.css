@@ -1,0 +1,91 @@
+.page-hero {
+  padding: 60px 0 30px;
+  text-align: center;
+}
+
+.page-hero .eyebrow {
+  color: var(--orange);
+  font-weight: 600;
+  font-size: .85rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.page-hero h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin: 12px 0 14px;
+}
+
+.page-hero p {
+  color: var(--ink-soft);
+  max-width: 560px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ink-soft);
+  font-weight: 500;
+  font-size: .9rem;
+  margin-bottom: 18px;
+  transition: color .3s ease, gap .3s ease;
+}
+
+.back-link:hover {
+  color: var(--orange);
+  gap: 12px;
+}
+
+.region-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  padding: 10px 0 50px;
+}
+
+.region-nav a {
+  padding: 9px 18px;
+  border-radius: 999px;
+  font-size: .85rem;
+  font-weight: 500;
+  background: var(--white);
+  border: 1px solid var(--line);
+  color: var(--ink-soft);
+  transition: all .3s ease;
+}
+
+.region-nav a:hover {
+  background: var(--orange);
+  border-color: var(--orange);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.region-block {
+  padding: 50px 0;
+  scroll-margin-top: 100px;
+}
+
+.region-block:nth-child(even) {
+  background: var(--cream-tint);
+}
+
+.region-block__head {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  margin-bottom: 30px;
+}
+
+.region-block__head h2 {
+  font-size: clamp(1.5rem, 2.6vw, 2rem);
+}
+
+.region-block__head span {
+  color: var(--ink-soft);
+  font-size: .9rem;
+}

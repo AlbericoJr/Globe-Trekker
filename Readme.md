@@ -1,83 +1,96 @@
-# Globe Trekker
+# ![](assets/logo.svg) Globe Trekker
 
-> Um guia visual de viagens para descobrir destinos, planejar roteiros e encontrar inspiração para a próxima aventura.
+> Um guia visual de viagens imersivo para descobrir destinos extraordinários, planejar roteiros inesquecíveis e encontrar inspiração pura para a próxima aventura.
 
-![Status](https://img.shields.io/badge/status-em%20desenvolvimento-f08a5d)
-![HTML5](https://img.shields.io/badge/HTML5-e34f26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572b6?logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-vanilla-f7df1e?logo=javascript&logoColor=111111)
+![Status](https://img.shields.io/badge/status-em%20desenvolvimento-f08a5d?style=flat-square)
+![HTML5](https://img.shields.io/badge/HTML5-e34f26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572b6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-vanilla-f7df1e?style=flat-square&logo=javascript&logoColor=111111)
 
-## Acesso ao site
+<div align="center">
+  <br>
+  <a href="https://albericojr.github.io/Globe-Trekker/"><strong>🚀 Testar a Demonstração Online</strong></a>
+  <br><br>
+</div>
 
-- **Demonstração online:** [Acessar o Globe Trekker](https://SEU-USUARIO.github.io/SEU-REPOSITORIO/)
+---
 
+## 💡 Sobre o projeto
 
-## Sobre o projeto
+O **Globe Trekker** nasceu com a proposta de unir o design editorial sofisticado à interatividade web moderna. Desenvolvido integralmente em português do Brasil, o ecossistema do site combina inspiração visual, um catálogo robusto de destinos, roteiros detalhados de viagem, artigos especializados e uma loja temática interativa para viajantes.
 
-O Globe Trekker é um site estático de turismo desenvolvido em português do Brasil. A experiência combina inspiração visual, catálogo de destinos, roteiros de viagem, artigos e uma loja de produtos para viajantes.
+O foco principal foi entregar uma **experiência de usuário fluida e responsiva**, garantindo navegação impecável em computadores, tablets e smartphones, com atenção especial aos detalhes visuais e à performance (sem uso de frameworks pesados).
 
-O projeto foi criado com foco em uma navegação simples, visual editorial e boa adaptação para telas grandes, tablets e celulares.
+---
 
-## Prévia do site
-
-Use esta seção para adicionar capturas de tela reais do projeto. Salve as imagens na pasta `docs/images/` e substitua os nomes dos arquivos nos exemplos abaixo.
+## 📸 Prévia do Projeto
 
 ### Página inicial
 
-![Página inicial do Globe Trekker](docs/images/home.png)
-
-### Destinos
-
-![Catálogo de destinos](docs/images/destinos.png)
+![Página inicial do Globe Trekker](assets/img/home.png)
 
 ### Planos de viagem
 
-![Planos de viagem](docs/images/planos-de-viagem.png)
+![Planos de viagem](assets/img/planos-de-viagem.png)
 
 ### Loja
 
-![Loja Globe Trekker](docs/images/loja.png)
+![Loja Globe Trekker](assets/img/loja.png)
 
 ### Blog
 
-![Artigos do Globe Trekker](docs/images/blog.png)
+![Artigos do Globe Trekker](assets/img/blog.png)
 
-> Caso as imagens ainda não existam, os espaços acima funcionam como referência para organizar os screenshots que serão adicionados posteriormente.
+<details>
+<summary><b>🔍 Clique para ver as capturas de tela</b></summary>
 
-## Páginas disponíveis
+- **Página Inicial:** `docs/images/home.png`
+- **Destinos:** `docs/images/destinos.png`
+- **Planos de Viagem:** `docs/images/planos-de-viagem.png`
+- **Loja:** `docs/images/loja.png`
+- **Blog:** `docs/images/blog.png`
 
-| Página            | Arquivo                  | Descrição                                                                       |
-| ----------------- | ------------------------ | ------------------------------------------------------------------------------- |
-| Página inicial    | `index.html`             | Hero, destinos em destaque, inspiração, histórias, depoimentos e newsletter.    |
-| Todos os destinos | `todos-os-destinos.html` | Catálogo organizado por regiões do mundo.                                       |
-| Planos de viagem  | `plano-de-viagem.html`   | Roteiros prontos com duração, preço e formulário de interesse.                  |
-| Loja              | `loja.html`              | Produtos de viagem separados por categoria, favoritos e carrinho demonstrativo. |
-| Blog              | `artigos.html`           | Artigos filtráveis por comida e bebida, compras, hotéis e orçamento.            |
+</details>
 
-## Funcionalidades
+---
 
-- Navegação responsiva com menu mobile.
-- Barra de progresso de leitura e cabeçalho com estado ao rolar.
-- Animações de entrada acionadas conforme o conteúdo aparece na tela.
-- Filtros por região na página de destinos.
-- Filtros por categoria no blog e na loja.
-- Sistema visual de favoritos para destinos e produtos.
-- Contador de itens do carrinho na loja.
-- Formulários com mensagens de confirmação na própria página.
-- Rolagem suave entre seções e botão para voltar ao topo.
-- Carrossel visual simples na área de destaques.
-- Suporte a `prefers-reduced-motion` para reduzir animações quando solicitado pelo sistema.
+## 🗂️ Páginas Disponíveis
 
-## Tecnologias e recursos
+| Página                | Arquivo                  | Descrição Principal                                                         |
+| :-------------------- | :----------------------- | :-------------------------------------------------------------------------- |
+| **Página Inicial**    | `index.html`             | Hero impactante, destinos em destaque, histórias, depoimentos e newsletter. |                        |
+| **Planos de Viagem**  | `plano-de-viagem.html`   | Roteiros prontos com duração, preços e formulário de interesse.             |
+| **Loja**              | `loja.html`              | E-commerce demonstrativo com categorias, favoritos e carrinho dinâmico.     |
+| **Blog**              | `artigos.html`           | Artigos filtráveis por gastronomia, dicas de compras, hotéis e orçamento.   |
 
-- **HTML5 semântico** para estrutura e acessibilidade básica.
-- **CSS3 puro**, com Grid, Flexbox, media queries, animações e variáveis de cor.
-- **JavaScript puro**, sem frameworks ou bibliotecas de lógica.
-- **Google Fonts:** Poppins e Inter.
-- **Font Awesome 6.5.1** para ícones.
-- **Picsum Photos** para imagens provisórias de composição visual.
+---
 
-## Estrutura do projeto
+## ✨ Funcionalidades em Destaque
+
+- 📱 **Navegação Responsiva:** Menu mobile otimizado e fluido.
+- 🎨 **Microinterações Avançadas:** Barra de progresso de leitura, cabeçalho dinâmico ao rolar a página e animações de entrada via scroll.
+- 🔍 **Filtros Dinâmicos:** Filtragem por região (destinos) e categorias (blog e loja).
+- ❤️ **Sistema de Favoritos:** Experiência interativa para salvar destinos e produtos favoritos.
+- 🛒 **Carrinho Interativo:** Contador de itens em tempo real na loja.
+- ✉️ **Formulários Inteligentes:** Validação e mensagens de confirmação na própria página.
+- ♿ **Acessibilidade & Performance:** Suporte a `prefers-reduced-motion` para respeitar as preferências de animação do sistema operacional do usuário.
+
+---
+
+## 🛠️ Tecnologias e Recursos Utilizados
+
+Este projeto foi construído "do zero", reforçando os fundamentos da web moderna:
+
+- **[HTML5](https://developer.mozilla.org/pt-BR/docs/Web/HTML):** Estruturação semântica focada em acessibilidade e SEO.
+- **[CSS3](https://developer.mozilla.org/pt-BR/docs/Web/CSS):** Estilização pura utilizando CSS Grid, Flexbox, Variáveis Customizadas (`--vars`), Media Queries e Animações nativas.
+- **[JavaScript (Vanilla)](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript):** Lógica interativa construída sem o auxílio de frameworks externos.
+- **Tipografia:** [Google Fonts](https://fonts.google.com/) (Poppins e Inter).
+- **Ícones:** [Font Awesome 6.5.1](https://fontawesome.com/).
+- **Imagens de Apoio:** [Picsum Photos](https://picsum.photos/) (utilizadas temporariamente para prototipagem).
+
+---
+
+## 📁 Estrutura de Pastas
 
 ```text
 Globe Trekker/
@@ -86,36 +99,37 @@ Globe Trekker/
 ├── plano-de-viagem.html
 ├── loja.html
 ├── artigos.html
-├── Documento.md
-├── Readme.md
 ├── css/
 │   └── style.css
-└── js/
-    └── script.js
+├── js/
+│   └── script.js
+└── docs/
+    └── images/
+        ├── home.png
+        ├── destinos.png
+        ├── planos-de-viagem.png
+        ├── loja.png
+        └── blog.png
 ```
+---
+## 🚀 Como Executar Localmente
+Se quiser rodar o projeto na sua máquina, é muito simples:
 
-Para organizar screenshots no repositório, você pode adicionar:
+#### Clone o repositório:
 
-```text
-├── docs/
-│   └── images/
-│       ├── home.png
-│       ├── destinos.png
-│       ├── planos-de-viagem.png
-│       ├── loja.png
-│       └── blog.png
-```
+Bash
+##### git clone [Globe-Trekker](https://github.com/AlbericoJr/Globe-Trekker)
 
-## Personalização
+- Abra a pasta do projeto no seu editor de código favorito (ex: VS Code).
 
-- Edite o conteúdo das páginas diretamente nos arquivos `.html`.
-- Atualize cores, espaçamentos, tipografia e responsividade em `css/style.css`.
-- Adicione ou altere filtros, formulários e interações em `js/script.js`.
-- Troque as imagens do Picsum Photos por imagens próprias ou licenciadas antes de publicar em produção.
-- Atualize os textos alternativos (`alt`) sempre que substituir imagens.
+- Instale a extensão Live Server no VS Code.
 
-## Créditos
+- Clique com o botão direito em index.html e selecione "Open with Live Server".
 
-- Ícones: [Font Awesome](https://fontawesome.com/)
-- Fontes: [Google Fonts](https://fonts.google.com/)
-- Imagens provisórias: [Picsum Photos](https://picsum.photos/)
+## 🤝 Créditos e Agradecimentos
+
+- Ícones fornecidos por Font Awesome.
+
+- Fontes tipográficas por Google Fonts.
+
+- Imagens de placeholder por Picsum Photos.

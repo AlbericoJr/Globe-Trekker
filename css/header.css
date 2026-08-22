@@ -1,0 +1,139 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(251, 242, 233, .85);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid transparent;
+  transition: border-color .3s ease, box-shadow .3s ease, padding .3s ease;
+}
+
+.header.scrolled {
+  border-color: var(--line);
+  box-shadow: 0 6px 24px -18px rgba(0, 0, 0, .25);
+}
+
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  transition: padding .3s ease;
+}
+
+.header.scrolled .header__inner {
+  padding: 12px 24px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: .5px;
+  font-size: 1.05rem;
+}
+
+.logo__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--orange);
+  color: #fff;
+  font-size: .8rem;
+  transform: rotate(-40deg);
+  transition: transform .5s var(--ease);
+}
+
+.logo:hover .logo__icon {
+  transform: rotate(0deg) scale(1.1);
+}
+
+.nav {
+  display: flex;
+  gap: 34px;
+}
+
+.nav a {
+  font-weight: 500;
+  font-size: .95rem;
+  color: var(--ink);
+  position: relative;
+  padding: 4px 0;
+}
+
+.nav a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  height: 2px;
+  width: 0%;
+  background: var(--orange);
+  transition: width .35s var(--ease);
+}
+
+.nav a:hover::after {
+  width: 100%;
+}
+
+.header__actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.icon-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ink);
+  font-weight: 500;
+  font-size: .9rem;
+  padding: 8px 4px;
+  transition: color .3s ease;
+}
+
+.icon-btn i {
+  transition: transform .35s var(--ease);
+}
+
+.icon-btn:hover i {
+  transform: rotate(-12deg) scale(1.15);
+  color: var(--orange);
+}
+
+.icon-btn:hover {
+  color: var(--orange);
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  padding: 6px;
+}
+
+.hamburger span {
+  width: 22px;
+  height: 2px;
+  background: var(--ink);
+  transition: all .35s var(--ease);
+  border-radius: 2px;
+}
+
+.hamburger.open span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.hamburger.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.open span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}

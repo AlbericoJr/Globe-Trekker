@@ -1,0 +1,151 @@
+@media (max-width: 1080px) {
+  .dest-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stories-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .highlights-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .article-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .plans-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .plan-steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .nav {
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: min(300px, 78vw);
+    background: var(--white);
+    flex-direction: column;
+    padding: 100px 32px 32px;
+    gap: 26px;
+    transform: translateX(100%);
+    transition: transform .45s var(--ease);
+    box-shadow: -20px 0 40px rgba(0, 0, 0, .12);
+  }
+
+  .nav.open {
+    transform: translateX(0);
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .icon-btn__label {
+    display: none;
+  }
+
+  .hero__inner {
+    grid-template-columns: 1fr;
+  }
+
+  .hero__gallery {
+    height: 400px;
+    order: -1;
+  }
+
+  .hero__desc {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding: 0 18px;
+  }
+
+  .header__inner {
+    padding: 16px 18px;
+  }
+
+  .hero {
+    padding: 40px 0 70px;
+  }
+
+  .dest-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .article-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .plans-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .plan-steps {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .section {
+    padding: 60px 0;
+  }
+
+  .section__head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer__grid {
+    grid-template-columns: 1fr 1fr;
+    margin-bottom: 20px;
+  }
+
+  .story-card--sm {
+    padding: 8px;
+  }
+
+  .newsletter {
+    padding: 90px 0;
+  }
+
+  .btn--dark {
+    display: none;
+  }
+}
+
+@media (max-width: 420px) {
+  .dest-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .plan-steps {
+    grid-template-columns: 1fr;
+  }
+}
