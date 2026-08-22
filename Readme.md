@@ -44,11 +44,10 @@ O foco principal foi entregar uma **experiência de usuário fluida e responsiva
 <details>
 <summary><b>🔍 Clique para ver as capturas de tela</b></summary>
 
-- **Página Inicial:** `docs/images/home.png`
-- **Destinos:** `docs/images/destinos.png`
-- **Planos de Viagem:** `docs/images/planos-de-viagem.png`
-- **Loja:** `docs/images/loja.png`
-- **Blog:** `docs/images/blog.png`
+- **Página Inicial:** `assets/img/home.png`
+- **Planos de Viagem:** `assets/img/planos-de-viagem.png`
+- **Loja:** `assets/img/loja.png`
+- **Blog:** `assets/img/blog.png`
 
 </details>
 
