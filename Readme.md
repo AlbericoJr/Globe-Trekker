@@ -2,10 +2,7 @@
 
 > Um guia visual de viagens imersivo para descobrir destinos extraordinários, planejar roteiros inesquecíveis e encontrar inspiração pura para a próxima aventura.
 
-![Status](https://img.shields.io/badge/status-em%20desenvolvimento-f08a5d?style=flat-square)
-![HTML5](https://img.shields.io/badge/HTML5-e34f26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572b6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-vanilla-f7df1e?style=flat-square&logo=javascript&logoColor=111111)
+![Status](https://img.shields.io/badge/status-em%20desenvolvimento-f08a5d?style=flat-square) ![HTML5](https://img.shields.io/badge/HTML5-e34f26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572b6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-vanilla-f7df1e?style=flat-square&logo=javascript&logoColor=11111)
 
 <div align="center">
   <br>
@@ -99,13 +96,23 @@ Globe Trekker/
 ├── loja.html
 ├── artigos.html
 ├── css/
-│   └── style.css
+│   ├── blog.css
+│   ├── destinos.css
+│   ├── footer.css
+│   ├── global.css
+│   ├── header.css
+│   ├── hero.css
+│   ├── index.css
+│   ├── loja.css
+│   ├── newsletter.css
+│   ├── plano-viagem.css
+│   ├── responsive.css
+│   └── sections.css
 ├── js/
 │   └── script.js
-└── docs/
-    └── images/
+└── assets/
+    └── img/
         ├── home.png
-        ├── destinos.png
         ├── planos-de-viagem.png
         ├── loja.png
         └── blog.png
